@@ -1,0 +1,45 @@
+﻿<Properties StartupConfiguration="{B939E96D-DBEC-46AE-A7C4-A14FD7F974CD}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="Tutorial6Ex2/Controllers/CampusController.cs">
+    <Files>
+      <File FileName="Tutorial6Ex2/Controllers/HomeController.cs" Line="17" Column="6" />
+      <File FileName="Tutorial6Ex2/wwwroot/css/site.css" />
+      <File FileName="Tutorial6Ex2/wwwroot/js/site.js" />
+      <File FileName="Tutorial6Ex2/appsettings.json" />
+      <File FileName="Tutorial6Ex2/Program.cs" />
+      <File FileName="Tutorial6Ex2/appsettings.Development.json" />
+      <File FileName="Tutorial6Ex2/Studentcontroller.cs" Line="14" Column="1" />
+      <File FileName="Tutorial6Ex2/Views/Index.cshtml" Line="6" Column="1" />
+      <File FileName="Tutorial6Ex2/Views/Student.cs" Line="1" Column="2" />
+      <File FileName="Tutorial6Ex2/Controllers/CampusController.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Tutorial6Ex2" expanded="True">
+            <Node name="Tutorial6Ex2" expanded="True">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Models" expanded="True" />
+              <Node name="Properties" expanded="True" />
+              <Node name="Views" expanded="True">
+                <Node name="Student.cs" selected="True" />
+              </Node>
+              <Node name="wwwroot" expanded="True">
+                <Node name="css" expanded="True" />
+                <Node name="js" expanded="True" />
+                <Node name="lib" expanded="True" />
+              </Node>
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Tutorial6Ex2 PreferredExecutionTarget="/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

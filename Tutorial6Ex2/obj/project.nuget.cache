@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "jiDjHfFnEYDI2qKLcYSf1EJIfhLgzHhAWobtUlxJUqBVAq3L5xMF/rmhBKeYnhZwlFXx9K9+UEyJLpy/UHmYow==",
+  "success": true,
+  "projectFilePath": "/Users/priyanshumonga/Projects/Tutorial6Ex2/Tutorial6Ex2/Tutorial6Ex2.csproj",
+  "expectedPackageFiles": [
+    "/Users/priyanshumonga/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/priyanshumonga/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/priyanshumonga/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
